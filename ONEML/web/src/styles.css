@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #5a0f38;
+  --trim: #baa771;
+}
+
+/**** Utility tokens for BOH aesthetic ****/
+.card { @apply bg-white rounded-2xl shadow-soft border border-brand-trim/40; }
+.card-hdr { @apply px-4 py-3 rounded-t-2xl font-semibold tracking-wide uppercase text-sm text-white; background: var(--brand); }
+.card-hdr .trim { color: var(--trim); }
+.btn { @apply px-3 py-2 rounded-xl border font-semibold; border-color: var(--trim); }
+.btn-primary { @apply text-white; background: var(--brand); border-color: var(--brand); }
+.label { @apply text-[11px] uppercase tracking-wide text-stone-500; }
+.input { @apply w-full rounded-xl border px-3 py-2 outline-none focus:ring-2; border-color: var(--trim); }
+.pill { @apply inline-flex items-center gap-2 px-2 py-1 rounded-full text-xs border; border-color: var(--trim); }
+
+/**** GP% status palette ****/
+.gp-supergreen { background:#00d08422; border-color:#00d084; }
+.gp-brightgreen { background:#2ecc7122; border-color:#2ecc71; }
+.gp-lightgreen { background:#7bdcb522; border-color:#7bdcb5; }
+.gp-mutedgreen { background:#a3d9a522; border-color:#a3d9a5; }
+.gp-mutedorange { background:#f5b56222; border-color:#f5b562; }
+.gp-darkorange { background:#f39c1222; border-color:#f39c12; }
+.gp-red { background:#e74c3c22; border-color:#e74c3c; }
